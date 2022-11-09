@@ -1,4 +1,4 @@
-Welkom op de BAP22_LUCAS_900YKUURNE wiki!
+Welkom op de BAP22_LUCAS_900YKUURNE wiki!  
 In deze wiki houd ik mijn wekelijks process bijhoud.
 
 ## Over het project 900 years Kuurne
